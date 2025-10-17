@@ -1,0 +1,49 @@
+<html>
+<head>
+      <meta charset="UTF-8">
+       <tittle>Pseudo-Element selectors Example</tittle>
+   <style>
+  
+        /* ::first-letter -style the first letter of a paragraph */
+          p::first-letter {
+             font-size: 200%;
+             font-weight: bold;
+             color: darkred;
+         }
+ 
+        /* ::first-line - style the first line of a paragraph */
+          p::first-line {
+              font-style: italic;
+              color: green;
+           }
+
+         /* ::before - insert content before an element */
+         h2::before {
+              content: " star";
+              color: orange;
+             }
+ 
+         /* ::after - insert content after an element */
+         h2::after {
+               content: "star";
+               color: orange;
+            }
+ 
+         /* ::selection -style selected text */
+           ::selection {
+              background-color: yellow;
+              color: black;
+              }
+
+         </style>
+       </head>
+      <body>
+            <h1>Pseudo-Element Selectors Demo</h1>
+            <h2>CSS Magic</h2>
+  
+         <p>
+            This paragraph demonstrates the use of pseudo-elements. The first letter is styled big and red, the first line is italic, and selecting text will highlight it in yellow.
+        </p>
+    
+   </body>
+</html>

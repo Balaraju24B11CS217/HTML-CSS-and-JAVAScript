@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Math Object Example</title>
+</head>
+<body>
+  <h2>Math Object Example</h2>
+  <p id="output"></p>
+
+  <script>
+    // Math object properties
+    let piValue = Math.PI; // value of pi
+    let eValue = Math.E; // value of Euler's number
+    let sqrt2Value = Math.SQRT2; // square root of 2
+
+    // Math object methods
+    let sqrtResult = Math.sqrt(16); // square root
+    let powerResult = Math.pow(2, 5); // 2^5
+    let absResult = Math.abs(-25); // absolute value
+    let roundResult = Math.round(4.7); // round
+    let ceilResult = Math.ceil(4.2); // ceil
+    let floorResult = Math.floor(4.8); // floor
+    let randomResult = Math.random(); // random number
+    let maxResult = Math.max(3, 9, 4, 6, 98); // max
+    let minResult = Math.min(3, 9, 4, 6, 98); // min
+
+    // Display result
+    document.getElementById("output").innerHTML =
+      "<b>Properties:</b><br>" +
+      "PI: " + piValue + "<br>" +
+      "E: " + eValue + "<br>" +
+      "SQRT2: " + sqrt2Value + "<br><br>" +
+      "<b>Methods:</b><br>" +
+      "Square Root of 16: " + sqrtResult + "<br>" +
+      "2^5 (Power): " + powerResult + "<br>" +
+      "Absolute of -25: " + absResult + "<br>" +
+      "Round(4.7): " + roundResult + "<br>" +
+      "Ceil(4.2): " + ceilResult + "<br>" +
+      "Floor(4.8): " + floorResult + "<br>" +
+      "Random Number (0-1): " + randomResult + "<br>" +
+      "Max(3, 9, 4, 6, 98): " + maxResult + "<br>" +
+      "Min(3, 9, 4, 6, 98): " + minResult;
+  </script>
+</body>
+</html>

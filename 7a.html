@@ -1,0 +1,27 @@
+<html>
+<head>
+	<title>Document Object Example</title>
+  </head>
+<body>
+      <h1 id="heading">Hello World!</h1>
+      <p>This is a demo of document object.</p>
+
+      <button onclick="showInfo()">Show Document Info</button>
+      <div id="output"></div>
+ 
+ <script>
+      function showInfo() {
+           // Using Document Properties
+	 let title = document.title;
+	 let url = document.URL;
+	 let lastModified = document.lastModified;
+ 
+           // Using Document Methods	
+	document.getElementById("heading").style.color = "blue"; // change heading color
+        document.getElementById("output").innerHTML = 
+		"Title: " + title + "<br>" + "URL: " + url + "<br>" + 
+		"Last Modified: " + lastModified;
+         }
+       </script>
+   </body>
+</html>

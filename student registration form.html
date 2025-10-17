@@ -1,0 +1,84 @@
+<html>
+<head>
+<center>
+      <tittle>Registration Form</tittle>
+</center>
+</head>
+     <body bgcolor="Skyblue">
+   
+    <h2 align="center">Student Registration Form</h2>
+   
+    <Form action="#" method="post">
+        <table border="1" align="center" cellpadding="10" cellsapcing="0">
+     <tr>
+          <td><lable for="fname">First Name:</lable></td>
+          <td><input type="text" id="fname" name="fname" required></td>
+     </tr>
+         <tr>
+            <td><lable for="lname">Last Name:</lable></td>
+          <td><input type="text" id="lname" name="lname" required></td>
+        </tr>
+      <tr>
+           <td><lable for="password">Password:</lable></td>
+           <td><input type="password" id="password" name="password" required></td>
+                 <method="get">
+          </tr>
+       <tr>
+            <td><lable for="age">Age:</lable></td>
+            <td><input type="number" id="age" name="age" min="0" max="100"></td>
+       </tr>
+      <tr>
+          <td><lable for="dob">Date of Birth:</lable></td>
+          <td><input type="date" id="dob" name="dob"></td>
+      </tr>
+            <tr>
+               <td>Gender:</td>
+             <td>
+                 <input type="radio" id="Male" name="gender" value="Male">
+                 <label for="male">Male</lable>
+                 <input type="radio" id="female" name="gender" value="Female">
+                 <lable for="female">Female</lable>
+            </td>
+          </tr>
+        <tr>
+             <td>Languages Known:</td>
+            <td>
+                <input type="checkbox" id="CPP" name="language" value="CPP">
+           
+                 <label for="CPP">CPP</label>
+
+                 <input type="checkbox" id="PYTHON" name="language" value="PYTHON">
+ 
+                 <label for="PYTHON">PYTHON</label>
+
+                 <input type="checkbox" id="C" name="language" value="C">
+ 
+                 <label for="C">C</label>
+             </td>
+          </tr>
+        <tr>
+            <td><label for="course">Course:</label></td>
+            <td>
+                 <select id="course" name="course">
+                 <option value="">---Select--</option>
+                 <option value="B.Tech">B.Tech</option>
+                 <option value="M.Tech">M.Tech</option>
+                 <option value="MCA">MCA</option>
+                 <option value="MBA">MBA</option>  
+             </td>
+         </tr>
+       <tr>
+          <td><label for="address">Address:</label></td>
+          <td><textarea id="address" name="address" rows="4" cols="30"></textarea></td>
+       </tr>
+     <tr>
+           <td colspan="2" align="center">
+                  <input type="submit" value="Submit">
+                  <input type="reset" value="Reset">
+           </td>
+        </tr>
+     </table>
+     </form>
+  </body>
+</html>               
+

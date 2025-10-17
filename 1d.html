@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<body bgcolor="white">
+     <meta charset="UTF-8">
+     <title>Thumbnail Image Gallery</title>
+     <style>
+           body{
+                front-family: Arial, sans-serif;
+                text-align: center;
+             }
+           .gallery{
+               display: flex;
+               flex-wrap: wrap;
+               justify-content: center;
+               gap: 15px;
+               margin-top: 20px;
+             }
+           .gallery a img {
+               width: 100px;
+               height: 100px;
+               object-fit: cover;
+               border: 2px solid #ccc;
+               border-radius: 8px;
+               transition: transform 0.3s;
+            }
+           .gallery a img:hover {
+                  transform: scale(1.1);
+                  border-color: #666;
+                }
+          </style>
+    </head>
+<body>
+  
+   <h1>My Image Gallery</h1>
+   <p>Click on a thumbnail to view the full-sized image</p>
+  
+   <div class="gallery">
+            <a href="C:\Users\balar\OneDrive\Pictures\krishna 2004.jpg"target="_blank">
+               <img src="C:\Users\balar\OneDrive\Pictures\krishna 2004.jpg" alt="Image 1" height="50" width="50>
+         </a>
+
+             <a href="C:\Users\balar\OneDrive\Pictures\4212.jpg"target="_blank">
+               <img src="C:\Users\balar\OneDrive\Pictures\4212.jpg" alt="Image 2" height="50" width="50>
+         </a>
+
+            <a href="C:\Users\balar\OneDrive\Pictures\balu.jpeg"target="_blank">
+               <img src="C:\Users\balar\OneDrive\Pictures\balu.jpeg" alt="Image 3" height="50" width="50>
+         </a>
+
+           <a href="C:\Users\balar\OneDrive\Pictures\ssc  certificate.pdf 2.jpeg"target="_blank">
+               <img src="C:\Users\balar\OneDrive\Pictures\ssc  certificate.pdf 2.jpeg" alt="Image 4" height="50" width="50>
+         </a>
+
+            <a href="C:\Users\balar\OneDrive\Pictures\puspha 4212@ kbr.webp"target="_blank">
+               <img src="C:\Users\balar\OneDrive\Pictures\puspha 4212@ kbr.webp" alt="Image 5" height="50" width="50>
+         </a>
+
+    </div>
+</body>
+<html>

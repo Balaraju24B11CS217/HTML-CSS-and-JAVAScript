@@ -1,0 +1,70 @@
+<html>
+<head>
+      <meta charset="UTF-8">
+      <tittle>Pseudo-Class selectors Example</tittle>
+   <style>
+      
+       /* :hover - When mouse is over the element */
+         a:hover {
+             color: red;
+             text-decoration: underline;
+          }
+  
+         /* :first-Child - targets the first child element */
+         ul li:first_child {
+                 font-weight:bold;
+                 color: green;
+           }
+        
+         /* :last-child - targets the last child element */
+        ul li:last-child {
+                 font-size: italic;
+                 color: blue;
+              }
+
+         /* :nth-child(n) - targets the nth child */
+           ul li:nth-child(2) {
+             background-color: #ffffcc;
+          }
+
+           /* :focus - applies when input is focused */
+          input:focus {
+              border: 2px solid orange;
+              outline: none;
+           }
+
+            /* :checked - when checkbox is selected */
+          input[type="checkbox"]:checked + label {
+               color: darkblue;
+               font-weight: bold;
+           }
+
+           /* :visited - visited links */
+              a:visited {
+               color: purple;
+              }
+        </style>
+    </head>
+  <body>
+              <h1>Pseudo-class Selectors Demo</h1>
+             <a href="https://www.linkedin.com/in/balarajukona4212/" target="_blank">Hover or visit me</a>
+        
+    <ul>
+           <li>First item</li>
+           <li>Second item</li>
+           <li>Third item</li>
+           <li>Last item</li> 
+      </ul>
+       
+      <form>
+             <p>
+                 <label for="Name:">Name:</label>
+                 <input type="text" id="name" placeholder="Type your name">
+             </p>
+         <p>
+              <input type="checkbox" id="agree">
+              <label for="agree">I agree to the terms</label>    
+         </p>
+    </form>
+ </body>
+</html>       

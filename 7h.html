@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>User-Defined Object Example</title>
+</head>
+<body>
+	<h2> User-Defined Object in Javascript</h2>
+	<p id = "output"></p>
+
+	<script>
+		//Construct function to define a user-defined object
+		function Student(name, age, marks) {
+
+			//Properties
+			this.name = name;
+			this.age = age;
+			this.marks = marks;
+
+			//Method
+			this.displayDetails = function() {
+				return "Name: " + this.name + ", Age: " + this.age + ", Marks: " + this.marks;
+			};
+
+			//Accesor(Getter) Method
+			this.getGrade = function() {
+				if(this.marks >= 90) return 'A';
+				else if(this.marks >= 75) return 'B';
+				else if(this.marks >= 60) return 'C';
+				else return "Fail";
+			};
+
+			//Accessor(Setter) Method
+			this.setMarks = function(newMarks) {
+				this.marks = newMarks;
+			};
+		}
+
+		//Create an object of Student using the constructor
+		let student1 = new Student("Ramesh", 20, 85);
+
+		//Use setter to update marks
+		student1.setMarks(92);
+
+		//Display details and grade
+		document.getElementById("output").innerHTML =
+		 student1.displayDetails() + "<br>" + "Grade: " + student1.getGrade();
+	</script>
+</body>
+</html>

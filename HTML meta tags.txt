@@ -1,0 +1,23 @@
+HTML meta tags
+
+Semantic elements
+
+Simple bare bones HTML webpage
+
+HTML5/CSS bare-bones newsletter template
+
+Add open graph social metadata- Twitter
+
+Essential meta tags for social media
+
+The meta element
+
+Open graph protocol
+
+Using open graph protocol on website
+
+Meta OGP guide for webmasters
+
+Bootstrap with HTML
+
+Bootstrap Layout Examples

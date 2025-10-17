@@ -1,0 +1,8 @@
+<html>
+<body>
+<a href="html.html">Home</a><br>
+<a href="">about</a><br>
+<a href="">course offered</a><br>
+<a href="">placements</a>
+</body>
+</html>

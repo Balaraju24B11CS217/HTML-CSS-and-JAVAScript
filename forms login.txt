@@ -1,0 +1,15 @@
+<html>
+<head>
+    <tittle>Log in Details</tittle>
+  </head>
+<body>
+   
+<form method="Get">
+Username:
+<input type="Text" name="Username">
+Password:
+<input type="PWD" name="Password">
+<input type="Submit" Reset="Submit">
+</form>
+</body>
+</html>

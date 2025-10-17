@@ -1,0 +1,69 @@
+<.!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+    <title>HTML Lists Example</title>
+
+</head>
+<body bgcolor="Yellow">
+<img scr="C:\Users\balar\OneDrive\Pictures\puspha 4212@ kbr.webp"align = "right" alt = "not visible"   height = "300" width = "300">
+
+
+
+     <h1>Demonstartion of HTML Lists</h1>
+<!-- Ordered List -->
+<h2>1. Ordered List</h2>
+<ol>
+    <li>First item</li>
+    <li>Second item</li>
+   <li>Third item</li>
+</ol>
+
+<!-- UnOrdered List -->
+<h2>2. UnOrdered List</h2>
+<ul>
+     <li>Apple</li>
+    <li>Grapes</li>
+    <li>Orange</li>
+</ul>
+
+<!-- Nested List -->
+<h2>3. Nested List (Unordered inside Ordered)</h2>
+<ol>
+    <li>Fruits
+         <ul>
+              <li>Mango</li>
+              <li>Grapes</li>
+           </ul>
+       </li>
+    <li>Vegetables
+         <ul>
+             <li>Carrot</li>
+             <li>Potato</li>
+         </ul>
+       </li>
+      </ol>
+
+<h2>4. un Ordered List inside Unordered List</h2>
+<ul>
+    <li>Steps to Prepare Tea:
+       <ol>
+           <li>Boil Water</li>
+           <li>Add Tea Leaves</li>
+           <li>Strain and Serve</li>
+       </ol>
+      </li>
+    </ul>
+
+<!-- Definition List -->
+<h2>5. Definition List</h2>
+<dl>
+     <dt>HTMl</dt>
+     <dd>HyperText Markup Language, used to Creat Webpages.</dd>
+       
+      <dt>CSS</dt>
+      <dd>Cascading Style Sheets, used to Style HTML elements.</dd>
+
+</dl>
+</body>
+</html>
